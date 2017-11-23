@@ -9,6 +9,9 @@ I included the files so that you can make the same. You need the kickad schemati
 [Kicad files](https://github.com/little-Mouse/ups-RaspberryPi/tree/master/KicadPcb)  
 [Taregt3001 files if you prefer](https://github.com/little-Mouse/ups-RaspberryPi/blob/master/UpsRaspberryV3.0Final.T3001A?raw=true)
 
+## Gerber
+[Gerber files](https://github.com/little-Mouse/ups-RaspberryPi/tree/master/XGerber)
+
 ## Material
 [Bill of material (.ods)](https://github.com/little-Mouse/ups-RaspberryPi/raw/master/BillOfMaterials.ods)  
 [Bill of material (.xlxs)](https://github.com/little-Mouse/ups-RaspberryPi/raw/master/BillOfMaterials.xlsx)  
