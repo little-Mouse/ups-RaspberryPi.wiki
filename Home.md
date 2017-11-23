@@ -1,6 +1,6 @@
 # Welcome
 This project is a plug-in li-po uninterrupted power supply for Raspberry Pi
-I included the files so that you can make the same. You need the kickad pcb layout (or just schematic), wich will give you the position of the components and how to place them. You can find the list of components under the bill of material section. You'll need a soldering iron to mount them on the pcb,so ...happy soldering  : )
+I included the files so that you can make the same. You need the kickad pcb layout (or just schematic), wich will give you the position of the components and how to place them. You can find the list of components under the bill of material section. You'll need a soldering iron to mount them on the pcb,so ...happy soldering  :-)
 
 ![Raspberry Pi ups diy]( https://github.com/little-Mouse/ups-RaspberryPi/raw/master/WP_20171013_008.jpg )
 ![Raspberry Pi ups diy]( https://github.com/little-Mouse/ups-RaspberryPi/raw/master/WP_20171013_006.jpg )
