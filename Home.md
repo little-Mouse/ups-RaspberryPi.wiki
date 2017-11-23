@@ -1,2 +1,10 @@
-Welcome to the ups-RaspberryPi wiki!
-[material](https://github.com/little-Mouse/ups-RaspberryPi/raw/master/BillOfMaterials.ods)
+# Welcome
+This project is a plug-in li-po uninterrupted power supply for Raspberry Pi
+
+## Material
+[Bill of material .ods](https://github.com/little-Mouse/ups-RaspberryPi/raw/master/BillOfMaterials.ods)
+[Bill of material .xlxs](https://github.com/little-Mouse/ups-RaspberryPi/raw/master/BillOfMaterials.xlsx)
+
+## Documentation
+[Documentation in .odt](https://github.com/little-Mouse/ups-RaspberryPi/blob/master/Ups.odt?raw=true)
+[Documentation in docx](https://github.com/little-Mouse/ups-RaspberryPi/raw/master/Ups.docx)
