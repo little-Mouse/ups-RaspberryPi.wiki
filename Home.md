@@ -5,6 +5,9 @@ I included the files so that you can make the same. You need the kickad pcb layo
 ![Raspberry Pi ups diy]( https://github.com/little-Mouse/ups-RaspberryPi/raw/master/WP_20171013_008.jpg )
 ![Raspberry Pi ups diy]( https://github.com/little-Mouse/ups-RaspberryPi/raw/master/WP_20171013_006.jpg )
 
+## Kicad
+[Kicad files](https://github.com/little-Mouse/ups-RaspberryPi/tree/master/KicadPcb)
+
 ## Material
 [Bill of material (.ods)](https://github.com/little-Mouse/ups-RaspberryPi/raw/master/BillOfMaterials.ods)  
 [Bill of material (.xlxs)](https://github.com/little-Mouse/ups-RaspberryPi/raw/master/BillOfMaterials.xlsx)  
